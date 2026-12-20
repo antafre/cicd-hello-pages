@@ -5,7 +5,7 @@ import App from './App'
 describe('App', () => {
   it('renders title', () => {
     render(<App />)
-    expect(screen.getByText(/Hello Pages/i)).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: /hello pages/i })).toBeInTheDocument()
   })
 
   it('renders about section', () => {
